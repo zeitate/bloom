@@ -1,0 +1,17 @@
+:root { --radius: 1rem; }
+* { box-sizing: border-box; }
+body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color:#1F2937; }
+h1,h2,h3 { font-family: 'Playfair Display', Inter, serif; }
+.card { border-radius: 1.25rem; border:1px solid rgba(244,114,182,.25); background: #fff; padding: 1rem; box-shadow: 0 16px 36px -16px rgba(244,114,182,.35); }
+.badge { display:inline-flex; align-items:center; border-radius:999px; padding:.2rem .6rem; font-size:.75rem; font-weight:600; background: #FCE7F3; color:#DB2777; }
+.btn { display:inline-flex; align-items:center; gap:.5rem; border-radius: .9rem; padding:.65rem 1.1rem; font-weight:600; }
+.btn-rose { background:#F472B6; color:#fff; }
+.product-img { position: relative; overflow: hidden; border-radius: 1rem; }
+.product-img img { transition: opacity .25s ease, transform .35s ease; display:block; width:100%; height: 14rem; object-fit: cover; }
+.product-img .img-alt { position:absolute; inset:0; opacity:0; }
+.product-card:hover .product-img .img-main { opacity:0; transform: scale(1.03); }
+.product-card:hover .product-img .img-alt { opacity:1; transform: scale(1.03); }
+.thumb { width: 64px; height: 64px; border-radius:.75rem; object-fit:cover; border:1px solid #FAD1E6; cursor:pointer; }
+.thumb.active { outline: 2px solid #F472B6; }
+.gallery-zoom:hover img { transform: scale(1.04); }
+.gallery-zoom img { transition: transform .25s ease; }

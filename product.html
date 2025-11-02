@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Bloom — feminine, bright flower shop HTML template." />
+<link rel="icon" href="/favicon.ico" />
+<title>Bloom — Flower Shop</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: { blush: '#FCE7F3', rose: '#F472B6', leaf: '#22C55E', ink: '#1F2937' },
+        borderRadius: { '2xl': '1.25rem' },
+        boxShadow: { soft: '0 16px 36px -16px rgba(0,0,0,.25)' }
+      }
+    }
+  }
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/styles.css" />
+
+  </head>
+  <body class="bg-white text-ink antialiased">
+    <header class="sticky top-0 z-50 backdrop-blur border-b border-rose-100 bg-white/80">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2 font-semibold">
+      <div class="w-7 h-7 rounded-full bg-rose-400"></div>
+      <span class="text-xl">Bloom</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-6">
+      <a class="text-sm hover:text-rose-500" href="shop.html">Shop</a>
+      <a class="text-sm hover:text-rose-500" href="about.html">About</a>
+      <a class="text-sm hover:text-rose-500" href="contact.html">Contact</a>
+      <a class="px-4 py-2 rounded-xl bg-rose-500 text-white" href="shop.html">Order Now</a>
+    </nav>
+    <details class="md:hidden">
+      <summary class="cursor-pointer px-3 py-1 border rounded-lg">Menu</summary>
+      <div class="mt-2 grid gap-2">
+        <a href="shop.html" class="py-1">Shop</a>
+        <a href="about.html" class="py-1">About</a>
+        <a href="contact.html" class="py-1">Contact</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+    <main class="py-16 md:py-24 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 gap-8">
+        <div>
+          <div class="card gallery-zoom">
+            <img id="mainImage" class="w-full h-[26rem] object-cover rounded-xl" src="https://images.unsplash.com/photo-1495433324511-bf8e92934d90?q=80&w=1600&auto=format&fit=crop" alt="Peony Crush" />
+          </div>
+          <div class="mt-3 flex gap-3">
+            <img class="thumb active" data-thumb="https://images.unsplash.com/photo-1495433324511-bf8e92934d90?q=80&w=1600&auto=format&fit=crop" src="https://images.unsplash.com/photo-1495433324511-bf8e92934d90?q=80&w=400&auto=format&fit=crop" alt="Thumb 1" />
+            <img class="thumb" data-thumb="https://images.unsplash.com/photo-1487014679447-9f8336841d58?q=80&w=1600&auto=format&fit=crop" src="https://images.unsplash.com/photo-1487014679447-9f8336841d58?q=80&w=400&auto=format&fit=crop" alt="Thumb 2" />
+            <img class="thumb" data-thumb="https://images.unsplash.com/photo-1504199367641-aba8151afac1?q=80&w=1600&auto=format&fit=crop" src="https://images.unsplash.com/photo-1504199367641-aba8151afac1?q=80&w=400&auto=format&fit=crop" alt="Thumb 3" />
+          </div>
+        </div>
+        <div>
+          <div class="text-sm text-rose-900/80">Bouquet</div>
+          <h1 class="text-3xl font-bold">Peony Crush</h1>
+          <div class="text-2xl font-semibold mt-2">$49</div>
+          <p class="mt-4 text-rose-900/80">A soft, romantic arrangement of blush peonies, garden roses, and eucalyptus.</p>
+          <div class="mt-6 flex items-center gap-3">
+            <button class="btn btn-rose">Add to cart</button>
+            <button class="px-4 py-2 rounded-xl border border-rose-200">Ask a question</button>
+          </div>
+          <div class="mt-8">
+            <h3 class="font-semibold text-lg">Care tips</h3>
+            <ul class="list-disc pl-6 mt-2 text-rose-900/80">
+              <li>Trim stems diagonally and change water every 2 days.</li>
+              <li>Keep away from direct sunlight and heat sources.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-12">
+        <h2 class="text-2xl font-bold">You may also like</h2>
+        <div class="mt-4 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <a href="product.html" class="product-card card">
+            <div class="product-img">
+              <img class="img-main" src="https://images.unsplash.com/photo-1474398603175-16f8f04b8f5c?q=80&w=1600&auto=format&fit=crop" alt="Lavender Fields" />
+              <img class="img-alt" src="https://images.unsplash.com/photo-1505325599230-8a1f49c36fc8?q=80&w=1600&auto=format&fit=crop" alt="Lavender Fields Alt" />
+            </div>
+            <div class="mt-3 flex items-start justify-between gap-2">
+              <div>
+                <h3 class="font-semibold text-lg">Lavender Fields</h3>
+                <div class="text-sm text-rose-900/80">Calming purples</div>
+              </div>
+              <div class="font-semibold">$42</div>
+            </div>
+          </a>
+          <a href="product.html" class="product-card card">
+            <div class="product-img">
+              <img class="img-main" src="https://images.unsplash.com/photo-1468327768560-75b778cbb551?q=80&w=1600&auto=format&fit=crop" alt="Sunlit Meadow" />
+              <img class="img-alt" src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?q=80&w=1600&auto=format&fit=crop" alt="Sunlit Meadow Alt" />
+            </div>
+            <div class="mt-3 flex items-start justify-between gap-2">
+              <div>
+                <h3 class="font-semibold text-lg">Sunlit Meadow</h3>
+                <div class="text-sm text-rose-900/80">Bright yellows</div>
+              </div>
+              <div class="font-semibold">$39</div>
+            </div>
+          </a>
+          <a href="product.html" class="product-card card">
+            <div class="product-img">
+              <img class="img-main" src="https://images.unsplash.com/photo-1504199367641-aba8151afac1?q=80&w=1600&auto=format&fit=crop" alt="Pastel Dream" />
+              <img class="img-alt" src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=1600&auto=format&fit=crop" alt="Pastel Dream Alt" />
+            </div>
+            <div class="mt-3 flex items-start justify-between gap-2">
+              <div>
+                <h3 class="font-semibold text-lg">Pastel Dream</h3>
+                <div class="text-sm text-rose-900/80">Blush & cream</div>
+              </div>
+              <div class="font-semibold">$55</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </main>
+    <footer class="border-t border-rose-100 mt-24">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 grid gap-8 md:grid-cols-4">
+    <div>
+      <div class="flex items-center gap-2 font-semibold">
+        <div class="w-7 h-7 rounded-full bg-rose-400"></div>
+        <span class="text-lg">Bloom</span>
+      </div>
+      <p class="mt-4 text-sm text-rose-800/80">Fresh florals, lovingly arranged.</p>
+    </div>
+    <nav>
+      <h4 class="font-semibold mb-3">Explore</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <nav>
+      <h4 class="font-semibold mb-3">Info</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#">Delivery</a></li>
+        <li><a href="#">Returns</a></li>
+        <li><a href="#">Care Tips</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h4 class="font-semibold mb-3">Newsletter</h4>
+      <p class="text-sm text-rose-800/80">Seasonal drops & tips.</p>
+      <form class="mt-3 flex gap-2" onsubmit="event.preventDefault(); alert('Subscribed!')">
+        <input type="email" placeholder="Email address" class="flex-1 rounded-xl border border-rose-200 px-3 py-2"/>
+        <button class="px-4 py-2 rounded-xl bg-rose-500 text-white">Subscribe</button>
+      </form>
+    </div>
+  </div>
+  <div class="py-4 text-center text-xs text-rose-800/70">© 2025 Bloom. All rights reserved.</div>
+</footer>
+
+    <script src="./assets/script.js"></script>
+  </body>
+</html>
